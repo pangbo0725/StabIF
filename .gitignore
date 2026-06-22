@@ -1,0 +1,44 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local configuration
+configs/local.env
+.env
+
+# Data and structures
+data/**
+!data/.gitkeep
+*.pdb
+*.pdb.gz
+*.cif
+*.mmcif
+*.fasta
+*.fa
+*.jsonl
+
+# Model checkpoints and cached tensors
+checkpoints/**
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Generated outputs
+outputs/**
+!outputs/.gitkeep
+!outputs/cache/
+!outputs/cache/.gitkeep
+*.csv
+*.log
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
